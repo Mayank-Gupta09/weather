@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="search-box">
+            <input type="text" placeholder="Enter your location" id="locationInput"/>
+        </div>
+        <button id="searchBtn">Check Weather</button>
+        
+        <div class="weather-box">
+            <p class="temperature" id="temperature">--</p>
+            <p class="description" id="description">--</p>
+        </div>
+        
+        <div class="weather-detail">
+            <div class="humidity">
+                <div class="text">
+                    <span id="humidityValue">--</span>
+                    <p>Humidity</p>
+                </div>
+            </div>
+            <div class="wind">
+                <div class="text">
+                    <span id="windValue">--</span>
+                    <p>Wind-Speed</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
